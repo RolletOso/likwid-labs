@@ -1,33 +1,192 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a0a0b"><meta name="description" content="Likwid Digital Labs is an independent technology and digital product studio building useful software.">
-<meta property="og:title" content="Likwid Labs — Ideas into useful technology"><meta property="og:description" content="Build. Experiment. Launch.">
-<link rel="icon" type="image/png" href="/likwid-mark.png"><link rel="apple-touch-icon" href="/likwid-mark.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="Likwid Digital Labs is an independent technology and digital product studio building useful software. Explore Tayi, MOVE and NO BE LIE.">
+<meta property="og:title" content="Likwid Labs — Ideas into useful technology">
+<meta property="og:description" content="Build. Experiment. Launch.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="/likwid-mark.png">
+<link rel="apple-touch-icon" href="/likwid-mark.png">
 <title>Likwid Labs — Ideas into useful technology</title>
 <style>
-:root{--bg:#0a0a0b;--yellow:#ffca02;--paper:#f4f2eb;--muted:#a6a39a;--line:#ffffff20;--max:1160px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--bg);color:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.eyebrow{color:var(--yellow);font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:22px;height:2px;background:currentColor;vertical-align:middle;margin:0 10px 3px 0}.header{position:sticky;top:0;z-index:10;background:#0a0a0beF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px}.brand img{width:41px;height:41px;border-radius:7px}.brand b{display:block;font-size:13px;letter-spacing:.14em}.brand small{display:block;color:#85827a;font-size:8px;letter-spacing:.16em;margin-top:4px}.links{display:flex;align-items:center;gap:27px}.links a{color:#c5c2b9;font-size:11px;font-weight:750}.links a:hover{color:var(--yellow)}.links .cta{padding:12px 16px;border-radius:99px;background:var(--yellow);color:#111}.toggle{display:none;background:none;color:white;border:1px solid var(--line);border-radius:9px;width:40px;height:40px}.hero{padding:98px 0 82px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-200px;top:-250px;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,#ffca0228,transparent 68%)}.heroGrid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.hero h1{font-size:clamp(49px,6.6vw,84px);line-height:.97;letter-spacing:-.075em;margin:22px 0;font-weight:850}.hero h1 span{color:var(--yellow)}.lead{max-width:580px;color:var(--muted);font-size:15px;line-height:1.9}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-flex;padding:15px 19px;border-radius:99px;font-size:11px;font-weight:900;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:var(--yellow);color:#111}.outline{border:1px solid #ffffff40}.markStage{min-height:340px;display:grid;place-items:center;position:relative}.markTile{width:min(270px,75%);aspect-ratio:1;padding:13px;background:var(--yellow);border-radius:23px;transform:rotate(3deg);box-shadow:0 25px 90px #ffca0225}.markTile img{width:100%;height:100%;display:block;border-radius:12px}.float{position:absolute;padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:#1b1b1e;box-shadow:0 15px 35px #0008;font-size:10px}.float b{display:block}.float small{color:var(--muted);font-size:9px}.f1{left:0;top:34px}.f2{right:0;bottom:34px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--yellow);margin-right:8px}.ticker{border-block:1px solid var(--line);padding:18px 0;color:#87847c;font-size:9px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;display:flex;justify-content:space-between;gap:18px;white-space:nowrap;overflow:hidden}.ticker span:after{content:" ✳";color:var(--yellow);font-size:13px;margin-left:16px}.section{padding:94px 0}.head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:35px}.head h2,.lab h2,.about h2{font-size:clamp(35px,4.7vw,58px);line-height:1;letter-spacing:-.07em;margin:15px 0 0}.intro{max-width:390px;color:var(--muted);font-size:12px;line-height:1.9}.work{background:#f2f0e9;color:#0a0a0b}.work .eyebrow{color:#715a00}.work .intro{color:#68655d}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.filter{padding:9px 14px;border:1px solid #ccc8bd;border-radius:99px;background:transparent;color:#5e5a52;font-size:10px;font-weight:900;cursor:pointer}.filter[aria-pressed=true],.filter:hover{background:#111;color:var(--yellow);border-color:#111}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{min-height:330px;padding:22px;border:1px solid #dfdcd3;border-radius:18px;background:#fffefa;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 18px 45px #00000012}.card[hidden]{display:none}.cardtop,.cardbottom{display:flex;align-items:center;justify-content:space-between;gap:10px}.idx,.type{font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#77736a}.status{padding:7px 9px;border-radius:99px;background:#f5edc9;color:#675200;font-size:8px;font-weight:900;text-transform:uppercase;letter-spacing:.1em}.projectArt{height:104px;margin:17px 0;display:grid;place-items:center;border-radius:13px;background:#101012;color:var(--yellow);font-size:38px;font-weight:950;letter-spacing:-.08em}.card h3{font-size:22px;letter-spacing:-.05em;margin:5px 0}.card p{font-size:11px;line-height:1.8;color:#6d6961;margin:0}.cardbottom{padding-top:16px;margin-top:18px;border-top:1px solid #e5e2d9}.cardbottom a{font-size:10px;font-weight:900;color:#141414}.capGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:35px}.cap{padding:23px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}.cap small{display:block;color:var(--yellow);font-size:9px;font-weight:900;letter-spacing:.15em;margin-bottom:26px}.cap h3{font-size:17px;margin:0 0 8px}.cap p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}.lab{background:#151516}.labGrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.lab p,.about p{font-size:13px;line-height:1.95;color:var(--muted)}.board{border:1px solid var(--line);border-radius:20px;padding:23px;background:linear-gradient(145deg,#ffca0212,#ffffff04)}.boardHead{display:flex;justify-content:space-between;padding-bottom:15px;border-bottom:1px solid var(--line);font-size:9px;font-weight:900;letter-spacing:.12em;color:#aaa69b;text-transform:uppercase}.item{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #ffffff12}.item:last-child{border:0}.ico{width:33px;height:33px;border-radius:9px;background:#ffca021a;color:var(--yellow);display:grid;place-items:center;font-weight:900}.item b{display:block;font-size:11px}.item small{display:block;color:#969187;font-size:9px;margin-top:3px}.state{font-size:8px;font-weight:900;color:var(--yellow);text-transform:uppercase}.about{background:var(--yellow);color:#0a0a0b}.about .eyebrow{color:#413400}.aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:65px}.about p{color:#403500}.stamp{display:inline-flex;align-items:center;gap:9px;border:1px solid #0005;border-radius:99px;padding:9px 13px;margin-top:20px;font-size:9px;font-weight:950;letter-spacing:.1em}.stamp img{width:25px;height:25px;border-radius:5px}.contact{text-align:center;padding:95px 0}.contact h2{max-width:720px;margin:15px auto;font-size:clamp(39px,5.5vw,68px);line-height:1;letter-spacing:-.07em}.contact p{max-width:480px;margin:auto;color:var(--muted);font-size:13px;line-height:1.8}.contact .actions{justify-content:center}footer{border-top:1px solid var(--line);padding:24px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;color:#8e8a80;font-size:9px}.footBrand{display:flex;align-items:center;gap:9px;color:var(--paper);font-weight:900;letter-spacing:.12em}.footBrand img{width:27px;height:27px;border-radius:5px}.footLinks{display:flex;gap:17px}.foot a:hover{color:var(--yellow)}
-@media(max-width:850px){.heroGrid{grid-template-columns:1.1fr .9fr;gap:20px}.markStage{min-height:300px}.markTile{width:220px}.cards{grid-template-columns:repeat(2,1fr)}.labGrid{gap:25px}}
-@media(max-width:650px){.wrap{width:calc(100% - 34px)}.nav{height:67px}.brand img{width:37px;height:37px}.brand b{font-size:11px}.toggle{display:block}.links{display:none;position:absolute;top:67px;left:0;right:0;background:#111;padding:12px 20px 20px;align-items:stretch;gap:0}.links.open{display:flex;flex-direction:column}.links a{padding:13px 3px;border-bottom:1px solid #ffffff12}.links .cta{margin-top:10px;text-align:center}.hero{padding:70px 0 55px}.heroGrid{grid-template-columns:1fr}.hero h1{font-size:clamp(48px,13vw,68px)}.lead{font-size:13px}.markStage{min-height:260px}.markTile{width:190px}.f1{top:20px}.f2{bottom:20px}.ticker{justify-content:flex-start}.section{padding:70px 0}.head{display:block}.intro{margin-top:15px}.cards,.capGrid,.labGrid,.aboutGrid{grid-template-columns:1fr}.card{min-height:315px}.capGrid{gap:9px}.cap{padding:20px}.cap small{margin-bottom:18px}.labGrid{gap:25px}.aboutGrid{gap:5px}.contact{padding:72px 0}.foot{align-items:flex-start;flex-direction:column}.footLinks{flex-wrap:wrap}}
+:root{--bg:#090909;--yellow:#ffca02;--paper:#f5f3ec;--muted:#a7a49b;--line:#ffffff20;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+.eyebrow{color:var(--yellow);font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.eyebrow:before{content:"";display:inline-block;width:22px;height:2px;background:currentColor;vertical-align:middle;margin:0 10px 3px 0}
+.header{position:sticky;top:0;z-index:10;background:#090909ed;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px}
+.brand img{width:41px;height:41px;border-radius:7px}
+.brand b{display:block;font-size:13px;letter-spacing:.14em}
+.brand small{display:block;color:#85827a;font-size:8px;letter-spacing:.16em;margin-top:4px}
+.links{display:flex;align-items:center;gap:27px}
+.links a{color:#c5c2b9;font-size:11px;font-weight:750}
+.links a:hover{color:var(--yellow)}
+.links .cta{padding:12px 16px;border-radius:99px;background:var(--yellow);color:#111}
+.toggle{display:none;background:none;color:white;border:1px solid var(--line);border-radius:9px;width:40px;height:40px}
+.hero{padding:98px 0 78px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-200px;top:-250px;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,#ffca0228,transparent 68%)}
+.heroGrid{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+.hero h1{font-size:clamp(49px,6.6vw,84px);line-height:.97;letter-spacing:-.075em;margin:22px 0;font-weight:850}
+.hero h1 span{color:var(--yellow)}
+.lead{max-width:580px;color:var(--muted);font-size:15px;line-height:1.9}
+.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:29px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 19px;border-radius:99px;font-size:11px;font-weight:900;transition:.2s}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--yellow);color:#111}
+.outline{border:1px solid #ffffff40}
+.markStage{min-height:340px;display:grid;place-items:center;position:relative}
+.markTile{width:min(270px,75%);aspect-ratio:1;padding:13px;background:var(--yellow);border-radius:23px;transform:rotate(3deg);box-shadow:0 25px 90px #ffca0225}
+.markTile img{width:100%;height:100%;display:block;border-radius:12px}
+.float{position:absolute;padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:#1b1b1e;box-shadow:0 15px 35px #0008;font-size:10px}
+.float b{display:block}.float small{color:var(--muted);font-size:9px}
+.f1{left:0;top:34px}.f2{right:0;bottom:34px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--yellow);margin-right:8px}
+.ticker{border-block:1px solid var(--line);padding:18px 0;color:#87847c;font-size:9px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;display:flex;justify-content:space-between;gap:18px;white-space:nowrap;overflow:hidden}
+.ticker span:after{content:" ✳";color:var(--yellow);font-size:13px;margin-left:16px}
+.section{padding:94px 0}
+.head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:35px}
+.head h2,.lab h2,.about h2{font-size:clamp(35px,4.7vw,58px);line-height:1;letter-spacing:-.07em;margin:15px 0 0}
+.intro{max-width:390px;color:var(--muted);font-size:12px;line-height:1.9}
+.work{background:#f2f0e9;color:#0a0a0a}
+.work .eyebrow{color:#715a00}
+.work .intro{color:#68655d}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filter{padding:9px 14px;border:1px solid #ccc8bd;border-radius:99px;background:transparent;color:#5e5a52;font-size:10px;font-weight:900;cursor:pointer}
+.filter[aria-pressed=true],.filter:hover{background:#111;color:var(--yellow);border-color:#111}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{min-width:0;border:1px solid #dfdcd3;border-radius:18px;background:#fffefa;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 45px #00000012}
+.card[hidden]{display:none}
+.preview{display:block;width:100%;aspect-ratio:3/2;background:#121212;overflow:hidden}
+.preview img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center;transition:transform .35s}
+.card:hover .preview img{transform:scale(1.025)}
+.cardbody{padding:19px 20px 20px;display:flex;flex-direction:column;flex:1}
+.cardtop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}
+.idx,.type{font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#77736a}
+.status{display:inline-flex;align-items:center;gap:6px;padding:7px 9px;border-radius:99px;background:#e7f2e6;color:#225d29;font-size:8px;font-weight:900;text-transform:uppercase;letter-spacing:.1em}
+.status:before{content:"";width:6px;height:6px;border-radius:50%;background:#3a9a48}
+.card h3{font-size:23px;letter-spacing:-.05em;margin:0 0 8px}
+.card p{font-size:11px;line-height:1.8;color:#6d6961;margin:0 0 14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:5px}
+.tag{background:#f0eee8;color:#5e5a52;border-radius:99px;padding:6px 8px;font-size:8px;font-weight:850;letter-spacing:.04em}
+.cardbottom{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid #e5e2d9;margin-top:17px;padding-top:15px}
+.cardbottom a{font-size:10px;font-weight:900;color:#141414}
+.cardbottom a:hover{color:#8a6d00}
+.cardbottom .source{color:#68645b}
+.note{font-size:9px;color:#77736a;line-height:1.6;margin-top:12px}
+.capGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:35px}
+.cap{padding:23px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}
+.cap small{display:block;color:var(--yellow);font-size:9px;font-weight:900;letter-spacing:.15em;margin-bottom:26px}
+.cap h3{font-size:17px;margin:0 0 8px}
+.cap p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}
+.lab{background:#151516}
+.labGrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}
+.lab p,.about p{font-size:13px;line-height:1.95;color:var(--muted)}
+.board{border:1px solid var(--line);border-radius:20px;padding:23px;background:linear-gradient(145deg,#ffca0212,#ffffff04)}
+.boardHead{display:flex;justify-content:space-between;padding-bottom:15px;border-bottom:1px solid var(--line);font-size:9px;font-weight:900;letter-spacing:.12em;color:#aaa69b;text-transform:uppercase}
+.item{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #ffffff12}
+.item:last-child{border:0}
+.ico{width:33px;height:33px;border-radius:9px;background:#ffca021a;color:var(--yellow);display:grid;place-items:center;font-weight:900}
+.item b{display:block;font-size:11px}.item small{display:block;color:#969187;font-size:9px;margin-top:3px}
+.state{font-size:8px;font-weight:900;color:var(--yellow);text-transform:uppercase}
+.about{background:var(--yellow);color:#0a0a0b}
+.about .eyebrow{color:#413400}
+.aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:65px}
+.about p{color:#403500}
+.stamp{display:inline-flex;align-items:center;gap:9px;border:1px solid #0005;border-radius:99px;padding:9px 13px;margin-top:20px;font-size:9px;font-weight:950;letter-spacing:.1em}
+.stamp img{width:25px;height:25px;border-radius:5px}
+.contact{text-align:center;padding:95px 0}
+.contact h2{max-width:720px;margin:15px auto;font-size:clamp(39px,5.5vw,68px);line-height:1;letter-spacing:-.07em}
+.contact p{max-width:480px;margin:auto;color:var(--muted);font-size:13px;line-height:1.8}
+.contact .actions{justify-content:center}
+footer{border-top:1px solid var(--line);padding:24px 0}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;color:#8e8a80;font-size:9px}
+.footBrand{display:flex;align-items:center;gap:9px;color:var(--paper);font-weight:900;letter-spacing:.12em}
+.footBrand img{width:27px;height:27px;border-radius:5px}
+.footLinks{display:flex;gap:17px}.foot a:hover{color:var(--yellow)}
+@media(max-width:900px){.heroGrid{grid-template-columns:1.1fr .9fr;gap:20px}.markStage{min-height:300px}.markTile{width:220px}.cards{grid-template-columns:repeat(2,1fr)}.labGrid{gap:25px}}
+@media(max-width:650px){.wrap{width:calc(100% - 34px)}.nav{height:67px}.brand img{width:37px;height:37px}.brand b{font-size:11px}.toggle{display:block}.links{display:none;position:absolute;top:67px;left:0;right:0;background:#111;padding:12px 20px 20px;align-items:stretch;gap:0}.links.open{display:flex;flex-direction:column}.links a{padding:13px 3px;border-bottom:1px solid #ffffff12}.links .cta{margin-top:10px;text-align:center}.hero{padding:70px 0 55px}.heroGrid{grid-template-columns:1fr}.hero h1{font-size:clamp(48px,13vw,68px)}.lead{font-size:13px}.markStage{min-height:260px}.markTile{width:190px}.f1{top:20px}.f2{bottom:20px}.ticker{justify-content:flex-start}.section{padding:70px 0}.head{display:block}.intro{margin-top:15px}.cards,.capGrid,.labGrid,.aboutGrid{grid-template-columns:1fr}.card{max-width:540px;width:100%;margin:0 auto}.capGrid{gap:9px}.cap{padding:20px}.cap small{margin-bottom:18px}.labGrid{gap:25px}.aboutGrid{gap:5px}.contact{padding:72px 0}.foot{align-items:flex-start;flex-direction:column}.footLinks{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="header"><div class="wrap nav"><a class="brand" href="#top" aria-label="Likwid Labs home"><img src="/likwid-mark.png" alt="LD logo"><span><b>LIKWID LABS</b><small>LIKWID DIGITAL LABS</small></span></a><button class="toggle" id="toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="links" id="links"><a href="#work">Products</a><a href="#lab">The Lab</a><a href="#opensource">Open source</a><a href="#about">About</a><a class="cta" href="#contact">Let's talk ↗</a></nav></div></header>
+<header class="header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Likwid Labs home"><img src="/likwid-mark.png" alt="Likwid Labs LD mark"><span><b>LIKWID LABS</b><small>LIKWID DIGITAL LABS</small></span></a>
+    <button class="toggle" id="toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="links" id="links"><a href="#work">Projects</a><a href="#lab">The Lab</a><a href="#opensource">Open source</a><a href="#about">About</a><a class="cta" href="#contact">Let's talk ↗</a></nav>
+  </div>
+</header>
 <main id="top">
-<section class="hero"><div class="wrap heroGrid"><div><div class="eyebrow">Independent digital product studio</div><h1>Ideas into<br><span>useful technology.</span></h1><p class="lead">Likwid Digital Labs builds digital products, explores new technologies and turns interesting problems into useful software. We build, experiment and share what we learn.</p><div class="actions"><a class="btn primary" href="#work">Explore our work ↘</a><a class="btn outline" href="#about">What we're about ↗</a></div></div><div class="markStage"><div class="markTile"><img src="/likwid-mark.png" alt="Likwid Digital Labs LD mark"></div><div class="float f1"><span class="dot"></span><b>Build</b><small>Products with purpose</small></div><div class="float f2"><span class="dot"></span><b>Explore</b><small>Ideas without limits</small></div></div></div></section>
+<section class="hero"><div class="wrap heroGrid">
+  <div><div class="eyebrow">Independent digital product studio</div><h1>Ideas into<br><span>useful technology.</span></h1>
+  <p class="lead">Likwid Digital Labs builds digital products, explores new technologies and turns interesting problems into useful software. We build, experiment and share what we learn.</p>
+  <div class="actions"><a class="btn primary" href="#work">Explore our projects ↘</a><a class="btn outline" href="#about">About the studio ↗</a></div></div>
+  <div class="markStage"><div class="markTile"><img src="/likwid-mark.png" alt="Likwid Digital Labs LD mark"></div><div class="float f1"><span class="dot"></span><b>Build</b><small>Products with purpose</small></div><div class="float f2"><span class="dot"></span><b>Explore</b><small>Ideas without limits</small></div></div>
+</div></section>
 <div class="wrap ticker"><span>Digital products</span><span>Experiments</span><span>Open source</span><span>Developer tools</span><span>Applied technology</span></div>
-<section class="section work" id="work"><div class="wrap"><div class="head"><div><div class="eyebrow">Selected work</div><h2>Small ideas.<br>Real-world possibilities.</h2></div><p class="intro">A growing collection of products and experiments from Likwid Labs. Some are being built; others are early explorations. We show the work as it develops.</p></div><div class="filters"><button class="filter" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="product" aria-pressed="false">Products</button><button class="filter" data-filter="experiment" aria-pressed="false">Experiments</button><button class="filter" data-filter="opensource" aria-pressed="false">Open source</button></div><div class="cards">
-<article class="card" data-cat="product opensource"><div><div class="cardtop"><span class="idx">PROJECT / 001</span><span class="status">Active build</span></div><div class="projectArt">TAYI</div><h3>Tayi</h3><p>A practical journey-planning experience focused on helping people understand routes, transport options and trip costs.</p></div><div class="cardbottom"><span class="type">Mobility · Transport</span><a href="https://github.com/RolletOso/tayi" target="_blank" rel="noreferrer">View source ↗</a></div></article>
-<article class="card" data-cat="product"><div><div class="cardtop"><span class="idx">PROJECT / 002</span><span class="status">In development</span></div><div class="projectArt">MENU</div><h3>MENU</h3><p>A nearby-first platform built around a simple idea: people nearby, people available, and people who actually respond.</p></div><div class="cardbottom"><span class="type">Discovery · Connection</span><span class="type">In progress</span></div></article>
-<article class="card" data-cat="experiment"><div><div class="cardtop"><span class="idx">EXPERIMENT / 003</span><span class="status">Exploration</span></div><div class="projectArt">LUDO</div><h3>Ludo</h3><p>An exploration into a standalone online board game, with private rooms, multiplayer turns and a smooth play experience.</p></div><div class="cardbottom"><span class="type">Games · Multiplayer</span><span class="type">Early concept</span></div></article>
-</div></div></section>
-<section class="section"><div class="wrap"><div class="head"><div><div class="eyebrow">What we do</div><h2>From first sketch<br>to working product.</h2></div><p class="intro">We like the full journey: finding a useful problem, testing an idea, building the software and improving it with real feedback.</p></div><div class="capGrid"><article class="cap"><small>01 / CREATE</small><h3>Digital products</h3><p>We design and build useful applications, tools and services that can grow into independent products.</p></article><article class="cap"><small>02 / EXPLORE</small><h3>Research & experiments</h3><p>We test new concepts, explore emerging technology and turn promising experiments into practical solutions.</p></article><article class="cap"><small>03 / SHARE</small><h3>Open source</h3><p>We publish selected work, document what we learn and invite developers to inspect, fork and improve it.</p></article></div></div></section>
-<section class="section lab" id="lab"><div class="wrap labGrid"><div><div class="eyebrow">Inside the lab</div><h2>Curiosity is part of the process.</h2><p>Not every idea begins as a business. Some begin as a question, a prototype or a technical challenge. The Lab is where those ideas get room to breathe, get tested and become something more.</p><p>Expect practical experiments across software, automation, AI, developer utilities and interactive experiences.</p><a class="btn outline" href="#contact">Have an idea to explore? ↗</a></div><div class="board"><div class="boardHead"><span>Areas of exploration</span><span>LAB / 2026</span></div><div class="item"><span class="ico">⌘</span><span><b>Developer utilities</b><small>Small tools that make building easier</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">✳</span><span><b>AI & automation</b><small>Useful applications of emerging technology</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">↗</span><span><b>Interactive experiences</b><small>Realtime, location and browser-based ideas</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">{ }</span><span><b>Open-source projects</b><small>Code and ideas worth sharing</small></span><span class="state">Ongoing</span></div></div></div></section>
+<section class="section work" id="work"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">Selected work</div><h2>Built ideas.<br>Ready to explore.</h2></div><p class="intro">A growing collection of products from Likwid Labs. Open a live project to try it for yourself, or inspect the public source code where it is available.</p></div>
+  <div class="filters" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="mobility" aria-pressed="false">Mobility</button><button class="filter" data-filter="games" aria-pressed="false">Games</button><button class="filter" data-filter="quiz" aria-pressed="false">Quiz & entertainment</button><button class="filter" data-filter="opensource" aria-pressed="false">Open source</button></div>
+  <div class="cards">
+    <article class="card" data-cat="mobility opensource">
+      <a class="preview" href="https://tayi-alpha.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Tayi live app"><img src="/images/tayi-preview.jpg" alt="Screenshot of Tayi's Port Harcourt journey planner"></a>
+      <div class="cardbody">
+        <div class="cardtop"><span class="idx">PROJECT / 001</span><span class="status">Live app</span></div>
+        <h3>Tayi</h3>
+        <p>A local transport guide for Port Harcourt. Plan practical journeys using familiar landmarks, informal transport connections and fare guidance.</p>
+        <div class="tags"><span class="tag">Route planning</span><span class="tag">Local transport</span><span class="tag">Fare guide</span></div>
+        <div class="cardbottom"><a href="https://tayi-alpha.vercel.app/" target="_blank" rel="noopener noreferrer">Open Tayi ↗</a><a class="source" href="https://github.com/RolletOso/tayi" target="_blank" rel="noopener noreferrer">Public source ↗</a></div>
+      </div>
+    </article>
+    <article class="card" data-cat="games">
+      <a class="preview" href="https://move-chess-bay.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open MOVE chess app"><img src="/images/move-preview.jpg" alt="Screenshot of MOVE chessboard and game controls"></a>
+      <div class="cardbody">
+        <div class="cardtop"><span class="idx">PROJECT / 002</span><span class="status">Live app</span></div>
+        <h3>MOVE</h3>
+        <p>A browser-based chess experience. Practise locally, create a private match with a friend, or challenge the Stockfish computer opponent.</p>
+        <div class="tags"><span class="tag">Chess</span><span class="tag">Play a friend</span><span class="tag">Stockfish AI</span></div>
+        <div class="cardbottom"><a href="https://move-chess-bay.vercel.app/" target="_blank" rel="noopener noreferrer">Play MOVE ↗</a><span class="type">Chess · Strategy</span></div>
+      </div>
+    </article>
+    <article class="card" data-cat="quiz games">
+      <a class="preview" href="https://nobelie.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open NO BE LIE quiz app"><img src="/images/nobelie-preview.jpg" alt="Screenshot of NO BE LIE Nigerian general-knowledge quiz welcome screen"></a>
+      <div class="cardbody">
+        <div class="cardtop"><span class="idx">PROJECT / 003</span><span class="status">Live app</span></div>
+        <h3>NO BE LIE</h3>
+        <p>A Nigerian general-knowledge quiz show. Answer 15 questions, use lifelines and climb the in-game prize ladder up to ₦1,000,000.</p>
+        <div class="tags"><span class="tag">Quiz show</span><span class="tag">Lifelines</span><span class="tag">15 questions</span></div>
+        <div class="cardbottom"><a href="https://nobelie.vercel.app/" target="_blank" rel="noopener noreferrer">Play NO BE LIE ↗</a><span class="type">Entertainment · Quiz</span></div>
+        <div class="note">All prize amounts are fictional in-game winnings. No real money is involved.</div>
+      </div>
+    </article>
+  </div>
+</div></section>
+<section class="section"><div class="wrap"><div class="head"><div><div class="eyebrow">What we do</div><h2>From first sketch<br>to working product.</h2></div><p class="intro">We like the full journey: finding a useful problem, testing an idea, building the software and improving it with real feedback.</p></div>
+  <div class="capGrid"><article class="cap"><small>01 / CREATE</small><h3>Digital products</h3><p>We design and build useful applications, tools and services that can grow into independent products.</p></article><article class="cap"><small>02 / EXPLORE</small><h3>Research & experiments</h3><p>We test new concepts, explore emerging technology and turn promising experiments into practical solutions.</p></article><article class="cap" id="opensource"><small>03 / SHARE</small><h3>Open source</h3><p>We publish selected work, document what we learn and invite developers to inspect, fork and improve it. Tayi's source code is publicly available.</p></article></div>
+</div></section>
+<section class="section lab" id="lab"><div class="wrap labGrid">
+  <div><div class="eyebrow">Inside the lab</div><h2>Curiosity is part of the process.</h2><p>Not every idea begins as a business. Some begin as a question, a prototype or a technical challenge. The Lab is where those ideas get room to breathe, get tested and become something more.</p><p>Expect practical experiments across software, automation, AI, developer utilities and interactive experiences.</p><a class="btn outline" href="#contact">Have an idea to explore? ↗</a></div>
+  <div class="board"><div class="boardHead"><span>Areas of exploration</span><span>LAB / 2026</span></div><div class="item"><span class="ico">⌘</span><span><b>Developer utilities</b><small>Small tools that make building easier</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">✳</span><span><b>AI & automation</b><small>Useful applications of emerging technology</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">↗</span><span><b>Interactive experiences</b><small>Realtime, location and browser-based ideas</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">{ }</span><span><b>Open-source projects</b><small>Code and ideas worth sharing</small></span><span class="state">Ongoing</span></div></div>
+</div></section>
 <section class="section about" id="about"><div class="wrap aboutGrid"><div><div class="eyebrow">About Likwid Labs</div><h2>Independent by nature.<br>Built with intention.</h2><div class="stamp"><img src="/likwid-mark.png" alt=""> LIKWID DIGITAL LABS</div></div><div><p>Likwid Digital Labs — also known as Likwid Labs — is an independent technology and digital product studio. It is a home for software products, experiments, developer tools and selected open-source projects.</p><p>We believe technology should do more than look impressive. It should be understandable, useful and built to solve real problems. We make things, learn from the process and keep improving.</p></div></div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Build something meaningful</div><h2>Have a problem worth solving?</h2><p>We're interested in useful ideas, thoughtful collaborations and projects that make technology work better for people.</p><div class="actions"><a class="btn primary" href="https://github.com/RolletOso" target="_blank" rel="noreferrer">Connect on GitHub ↗</a><a class="btn outline" href="#work">Explore our work ↗</a></div></div></section>
-</main><footer><div class="wrap foot"><div class="footBrand"><img src="/likwid-mark.png" alt=""> LIKWID DIGITAL LABS</div><span>© <span id="year">2026</span> Likwid Digital Labs. Built with intention.</span><div class="footLinks"><a href="#work">Products</a><a href="#lab">The Lab</a><a id="opensource" href="https://github.com/RolletOso" target="_blank" rel="noreferrer">GitHub ↗</a></div></div></footer>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Build something meaningful</div><h2>Have a problem worth solving?</h2><p>We're interested in useful ideas, thoughtful collaborations and projects that make technology work better for people.</p><div class="actions"><a class="btn primary" href="https://github.com/RolletOso/likwid-labs" target="_blank" rel="noopener noreferrer">Visit our GitHub ↗</a><a class="btn outline" href="#work">Explore our projects ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div class="footBrand"><img src="/likwid-mark.png" alt=""> LIKWID DIGITAL LABS</div><span>© <span id="year">2026</span> Likwid Digital Labs. Built with intention.</span><div class="footLinks"><a href="#work">Projects</a><a href="#lab">The Lab</a><a href="https://github.com/RolletOso/likwid-labs" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
 <script>
-const toggle=document.getElementById('toggle'),links=document.getElementById('links');toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰'}));document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.card').forEach(c=>c.hidden=b.dataset.filter!=='all'&&!c.dataset.cat.split(' ').includes(b.dataset.filter))}));document.getElementById('year').textContent=new Date().getFullYear();
-</script></body></html>
+const toggle=document.getElementById('toggle'),links=document.getElementById('links');
+toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰';});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='☰';}));
+document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));document.querySelectorAll('.card').forEach(card=>{card.hidden=button.dataset.filter!=='all'&&!card.dataset.cat.split(' ').includes(button.dataset.filter);});}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
