@@ -27,16 +27,16 @@ function draw(post){
   ctx.fillStyle='#aaa69b';ctx.font='700 14px Arial';ctx.fillText('IDEAS INTO USEFUL TECHNOLOGY',147,125);
   ctx.fillStyle='#ffca02';ctx.font='900 17px Arial';ctx.fillText(post.label.toUpperCase(),68,218);
   let headline=post.title;
-  let y=wrap(headline,68,315,900,88,'900 72px Arial','#f5f3ec');
+  let y=wrap(headline,68,315,490,76,'900 62px Arial','#f5f3ec');
   const shortCopy={
     approach:'Start with the real problem. Build what helps.',
     products:'Useful digital tools, shaped around everyday needs.',
     technology:'Big ideas in technology, made easier to understand.',
     ideas:'Small everyday frustrations can inspire useful tools.'
   }[post.cat]||'Ideas into useful technology.';
-  wrap(shortCopy,72,y+48,820,39,'400 27px Arial','#d4d0c7');
+  wrap(shortCopy,72,y+42,455,34,'400 23px Arial','#d4d0c7');
   // A luminous, dimensional graphic carries the message instead of a crowded list.
-  const cx=735,cy=700;
+  const cx=800,cy=710;
   ctx.save();
   ctx.shadowColor='#ffca02';ctx.shadowBlur=55;
   const orb=ctx.createRadialGradient(cx-90,cy-120,20,cx,cy,330);orb.addColorStop(0,'#fff3b0');orb.addColorStop(.18,'#ffca02');orb.addColorStop(.58,'#8b6500');orb.addColorStop(1,'#211b0b');
@@ -49,9 +49,9 @@ function draw(post){
   ctx.restore();
   // Floating glass panel gives the artwork depth, echoing the supplied reference.
   ctx.fillStyle='#0a090dcc';ctx.strokeStyle='#ffffff75';ctx.lineWidth=2;
-  roundRect(ctx,440,430,500,420,32);ctx.fill();ctx.stroke();
-  ctx.fillStyle='#ffca02';ctx.font='900 15px Arial';ctx.fillText('BUILD  /  EXPERIMENT  /  IMPROVE',478,488);
-  ctx.fillStyle='#f5f3ec';ctx.font='900 48px Arial';ctx.fillText(post.cat==='technology'?'MAKE IT CLEAR':post.cat==='products'?'MADE TO BE USEFUL':post.cat==='ideas'?'THINK PRACTICAL':'SOLVE WHAT MATTERS',478,565);
+  roundRect(ctx,520,450,490,390,32);ctx.fill();ctx.stroke();
+  ctx.fillStyle='#ffca02';ctx.font='900 15px Arial';ctx.fillText('BUILD  /  EXPERIMENT  /  IMPROVE',555,505);
+  ctx.fillStyle='#f5f3ec';ctx.font='900 48px Arial';ctx.fillText(post.cat==='technology'?'MAKE IT CLEAR':post.cat==='products'?'MADE TO BE USEFUL':post.cat==='ideas'?'THINK PRACTICAL':'SOLVE WHAT MATTERS',555,580);
   ctx.fillStyle='#aaa69b';ctx.font='600 19px Arial';ctx.fillText('LIKWID LABS',68,1008);
   ctx.fillStyle='#aaa69b';ctx.font='600 16px Arial';ctx.fillText('likwid.vercel.app',850,1008);
 }
