@@ -25,9 +25,7 @@ function draw(post){
   ctx.strokeStyle='#ffffff0c';ctx.lineWidth=1;
   for(let x=0;x<=W;x+=48){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}
   for(let y=0;y<=H;y+=48){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
-  // Small category marker; keep the information, not repeated branding.
-  ctx.fillStyle='#ffca02';roundRect(ctx,64,55,12,48,6);ctx.fill();
-  ctx.fillStyle='#f5f1e6';ctx.font='italic 800 17px Raleway';ctx.fillText(post.label,94,86);
+  // Removed the top category label for a cleaner flyer header.
   // Main warm-cream information card.
   ctx.save();ctx.translate(540,405);ctx.rotate(-.025);
   ctx.shadowColor='#000000aa';ctx.shadowBlur=34;ctx.shadowOffsetY=18;
