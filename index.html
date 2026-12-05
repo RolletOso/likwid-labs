@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090909">
-<meta name="description" content="Likwid Digital Labs is an independent technology and digital product studio building useful software. Explore Tayi, MOVE and NO BE LIE.">
+<meta name="description" content="Likwid Digital Labs is an independent technology and digital product studio building useful software. Explore live products and works in progress including Tayi, MOVE, NO BE LIE, Ludo and MENU.">
 <meta property="og:title" content="Likwid Labs — Ideas into useful technology">
 <meta property="og:description" content="Build. Experiment. Launch.">
 <meta property="og:type" content="website">
@@ -83,6 +83,30 @@ button{font:inherit}
 .cardbottom a:hover{color:#8a6d00}
 .cardbottom .source{color:#68645b}
 .note{font-size:9px;color:#77736a;line-height:1.6;margin-top:12px}
+.project-lab{margin-top:64px;padding-top:48px;border-top:1px solid #d9d5ca}
+.project-lab .head{margin-bottom:25px}
+.project-lab .head h2{font-size:clamp(30px,4vw,45px)}
+.concept-preview{width:100%;aspect-ratio:3/2;overflow:hidden;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:19px 21px;color:#fff;background:#121212}
+.concept-kicker{font-size:9px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;opacity:.78}
+.concept-caption{font-size:9px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.menu-concept{background:radial-gradient(circle at 75% 44%,#ffca0240,transparent 32%),linear-gradient(135deg,#111 5%,#232015 100%)}
+.menu-word{font-size:clamp(48px,6vw,72px);font-weight:950;letter-spacing:-.09em;color:#ffca02;line-height:.9}
+.menu-presence{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:800;letter-spacing:.04em}
+.menu-presence .bubble{width:29px;height:29px;display:grid;place-items:center;border:2px solid #242018;border-radius:50%;background:#ffca02;color:#111;font-size:9px}
+.menu-presence .bubble:nth-child(2){background:#f4f2eb;margin-left:-14px}
+.menu-presence .bubble:nth-child(3){background:#b9c9a7;margin-left:-14px}
+.menu-presence .live-dot{height:7px;width:7px;border-radius:50%;background:#9ed58b;margin-left:5px}
+.ludo-concept{align-items:center;background:radial-gradient(circle at 50% 50%,#ffca021c,transparent 52%),#121212}
+.ludo-board{width:116px;height:116px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:5px;padding:7px;border:2px solid #ffca02;border-radius:13px;transform:rotate(-4deg);box-shadow:0 12px 30px #0008}
+.ludo-cell{display:grid;place-items:center;border-radius:5px;background:#ffffff13;color:#ffca02;font-size:18px;font-weight:900}
+.ludo-cell:nth-child(2),.ludo-cell:nth-child(4){background:#ffca0230}
+.ludo-cell:nth-child(5){background:#ffca02;color:#111;font-size:23px}
+.ludo-cell:nth-child(6),.ludo-cell:nth-child(8){background:#ffffff20}
+.status.wip{background:#fff0c2;color:#735200}
+.status.wip:before{background:#d49a12}
+.status.concept{background:#e9e5f5;color:#4d397b}
+.status.concept:before{background:#8065b6}
+@media(max-width:650px){.project-lab{margin-top:48px;padding-top:36px}.project-lab .head h2{font-size:36px}.concept-preview{max-width:540px;margin:0 auto}}
 .capGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:35px}
 .cap{padding:23px;border:1px solid var(--line);border-radius:17px;background:#ffffff06}
 .cap small{display:block;color:var(--yellow);font-size:9px;font-weight:900;letter-spacing:.15em;margin-bottom:26px}
@@ -136,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:24px 0}
 <div class="wrap ticker"><span>Digital products</span><span>Experiments</span><span>Open source</span><span>Developer tools</span><span>Applied technology</span></div>
 <section class="section work" id="work"><div class="wrap">
   <div class="head"><div><div class="eyebrow">Selected work</div><h2>Built ideas.<br>Ready to explore.</h2></div><p class="intro">A growing collection of products from Likwid Labs. Open a live project to try it for yourself, or inspect the public source code where it is available.</p></div>
-  <div class="filters" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="mobility" aria-pressed="false">Mobility</button><button class="filter" data-filter="games" aria-pressed="false">Games</button><button class="filter" data-filter="quiz" aria-pressed="false">Quiz & entertainment</button><button class="filter" data-filter="opensource" aria-pressed="false">Open source</button></div>
+  <div class="filters" aria-label="Filter projects"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="mobility" aria-pressed="false">Mobility</button><button class="filter" data-filter="games" aria-pressed="false">Games</button><button class="filter" data-filter="quiz" aria-pressed="false">Quiz & entertainment</button><button class="filter" data-filter="opensource" aria-pressed="false">Open source</button><button class="filter" data-filter="lab" aria-pressed="false">In the Lab</button></div>
   <div class="cards">
     <article class="card" data-cat="mobility opensource">
       <a class="preview" href="https://tayi-alpha.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Tayi live app"><img src="/images/tayi-preview.jpg" alt="Screenshot of Tayi's Port Harcourt journey planner"></a>
@@ -170,6 +194,43 @@ footer{border-top:1px solid var(--line);padding:24px 0}
       </div>
     </article>
   </div>
+  <div class="project-lab">
+    <div class="head">
+      <div><div class="eyebrow">In the Lab</div><h2>What's taking shape.<br>What's next.</h2></div>
+      <p class="intro">Not every project is ready for launch. These are active ideas and works in progress — shared openly as they develop, change and improve.</p>
+    </div>
+    <div class="cards">
+      <article class="card" data-cat="lab connection">
+        <div class="concept-preview menu-concept" role="img" aria-label="MENU concept artwork representing people nearby and available">
+          <span class="concept-kicker">PEOPLE NEARBY / CONNECTION</span>
+          <div class="menu-word">MENU</div>
+          <div class="menu-presence"><span class="bubble">A</span><span class="bubble">B</span><span class="bubble">C</span><span class="live-dot"></span><span>People available around you</span></div>
+          <span class="concept-caption">PEOPLE NEARBY. PEOPLE AVAILABLE.</span>
+        </div>
+        <div class="cardbody">
+          <div class="cardtop"><span class="idx">PROJECT / 004</span><span class="status wip">In development</span></div>
+          <h3>MENU</h3>
+          <p>A nearby-first adult connection platform built around discovering people in your vicinity, seeing who is available and connecting with people who actually respond.</p>
+          <div class="tags"><span class="tag">Nearby discovery</span><span class="tag">Availability</span><span class="tag">People & connection</span></div>
+          <div class="cardbottom"><span class="type">Connection · Discovery</span><span class="type">Work in progress</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="lab games">
+        <div class="concept-preview ludo-concept" role="img" aria-label="Ludo concept artwork with a simple board and dice">
+          <span class="concept-kicker">LUDO / ONLINE MULTIPLAYER</span>
+          <div class="ludo-board" aria-hidden="true"><span class="ludo-cell">●</span><span class="ludo-cell">●</span><span class="ludo-cell">●</span><span class="ludo-cell">●</span><span class="ludo-cell">✦</span><span class="ludo-cell">●</span><span class="ludo-cell">●</span><span class="ludo-cell">●</span><span class="ludo-cell">●</span></div>
+          <span class="concept-caption">ROLL. PLAY. CONNECT.</span>
+        </div>
+        <div class="cardbody">
+          <div class="cardtop"><span class="idx">PROJECT / 005</span><span class="status concept">Early concept</span></div>
+          <h3>Ludo</h3>
+          <p>A standalone online Ludo game concept exploring private rooms, multiplayer turns and a dedicated game experience for playing with friends.</p>
+          <div class="tags"><span class="tag">Board game</span><span class="tag">Multiplayer</span><span class="tag">Private rooms</span></div>
+          <div class="cardbottom"><span class="type">Games · Multiplayer</span><span class="type">Under exploration</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
 </div></section>
 <section class="section"><div class="wrap"><div class="head"><div><div class="eyebrow">What we do</div><h2>From first sketch<br>to working product.</h2></div><p class="intro">We like the full journey: finding a useful problem, testing an idea, building the software and improving it with real feedback.</p></div>
   <div class="capGrid"><article class="cap"><small>01 / CREATE</small><h3>Digital products</h3><p>We design and build useful applications, tools and services that can grow into independent products.</p></article><article class="cap"><small>02 / EXPLORE</small><h3>Research & experiments</h3><p>We test new concepts, explore emerging technology and turn promising experiments into practical solutions.</p></article><article class="cap" id="opensource"><small>03 / SHARE</small><h3>Open source</h3><p>We publish selected work, document what we learn and invite developers to inspect, fork and improve it. Tayi's source code is publicly available.</p></article></div>
@@ -178,7 +239,7 @@ footer{border-top:1px solid var(--line);padding:24px 0}
   <div><div class="eyebrow">Inside the lab</div><h2>Curiosity is part of the process.</h2><p>Not every idea begins as a business. Some begin as a question, a prototype or a technical challenge. The Lab is where those ideas get room to breathe, get tested and become something more.</p><p>Expect practical experiments across software, automation, AI, developer utilities and interactive experiences.</p><a class="btn outline" href="#contact">Have an idea to explore? ↗</a></div>
   <div class="board"><div class="boardHead"><span>Areas of exploration</span><span>LAB / 2026</span></div><div class="item"><span class="ico">⌘</span><span><b>Developer utilities</b><small>Small tools that make building easier</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">✳</span><span><b>AI & automation</b><small>Useful applications of emerging technology</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">↗</span><span><b>Interactive experiences</b><small>Realtime, location and browser-based ideas</small></span><span class="state">Exploring</span></div><div class="item"><span class="ico">{ }</span><span><b>Open-source projects</b><small>Code and ideas worth sharing</small></span><span class="state">Ongoing</span></div></div>
 </div></section>
-<section class="section about" id="about"><div class="wrap aboutGrid"><div><div class="eyebrow">About Likwid Labs</div><h2>Independent by nature.<br>Built with intention.</h2><div class="stamp"><img src="/likwid-mark.png" alt=""> LIKWID DIGITAL LABS</div></div><div><p>Likwid Digital Labs — also known as Likwid Labs — is an independent technology and digital product studio. It is a home for software products, experiments, developer tools and selected open-source projects.</p><p>We believe technology should do more than look impressive. It should be understandable, useful and built to solve real problems. We make things, learn from the process and keep improving.</p></div></div></section>
+<section class="section about" id="about"><div class="wrap aboutGrid"><div><div class="eyebrow">About Likwid Labs</div><h2>Independent by nature.<br>Built with intention.</h2><div class="stamp"><img src="/likwid-mark.png" alt=""> LIKWID DIGITAL LABS</div></div><div><p>Likwid Digital Labs — also known as Likwid Labs — is an independent technology and digital product studio. It is a home for software products, experiments, developer tools and selected open-source projects.</p><p>We believe technology should do more than look impressive. It should be understandable, useful and built to solve real problems. Nothing we build is ever perfect; every release gives us another opportunity to learn, refine and improve.</p></div></div></section>
 <section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Build something meaningful</div><h2>Have a problem worth solving?</h2><p>We're interested in useful ideas, thoughtful collaborations and projects that make technology work better for people.</p><div class="actions"><a class="btn primary" href="https://github.com/RolletOso/likwid-labs" target="_blank" rel="noopener noreferrer">Visit our GitHub ↗</a><a class="btn outline" href="#work">Explore our projects ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><div class="footBrand"><img src="/likwid-mark.png" alt=""> LIKWID DIGITAL LABS</div><span>© <span id="year">2026</span> Likwid Digital Labs. Built with intention.</span><div class="footLinks"><a href="#work">Projects</a><a href="#lab">The Lab</a><a href="https://github.com/RolletOso/likwid-labs" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
