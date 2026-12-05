@@ -57,5 +57,6 @@ function draw(post){
 function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 function pick(){const c=document.getElementById('category').value;const pool=posts.filter(p=>c==='all'||p.cat===c);current=pool[Math.floor(Math.random()*pool.length)];draw(current);document.getElementById('title').textContent=current.title;document.getElementById('body').textContent=current.body;updateFormatLabels()}
 function updateFormatLabels(){document.getElementById('dimensions').textContent='1080 × 1080 / PNG';document.getElementById('download').textContent='Download square PNG ↓'}
-document.getElementById('random').addEventListener('click',pick);document.getElementById('category').addEventListener('change',pick);document.getElementById('download').addEventListener('click',()=>{const a=document.createElement('a');a.download='likwid-labs-square-post.png';a.href=canvas.toDataURL('image/png');a.click()});\ndocument.fonts.load('900 68px Raleway').then(()=>pick()).catch(()=>pick());
+document.getElementById('random').addEventListener('click',pick);document.getElementById('category').addEventListener('change',pick);document.getElementById('download').addEventListener('click',()=>{const a=document.createElement('a');a.download='likwid-labs-square-post.png';a.href=canvas.toDataURL('image/png');a.click()});
+document.fonts.load('900 68px Raleway').then(()=>pick()).catch(()=>pick());
 </script></body></html>
