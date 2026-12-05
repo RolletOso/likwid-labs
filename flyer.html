@@ -27,14 +27,14 @@ function draw(post){
   for(let y=0;y<=H;y+=48){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
   // Small category marker; keep the information, not repeated branding.
   ctx.fillStyle='#ffca02';roundRect(ctx,64,55,12,48,6);ctx.fill();
-  ctx.fillStyle='#f5f1e6';ctx.font='italic 800 17px Raleway';ctx.fillText(post.label.toUpperCase(),94,86);
+  ctx.fillStyle='#f5f1e6';ctx.font='italic 800 17px Raleway';ctx.fillText(post.label,94,86);
   // Main warm-cream information card.
   ctx.save();ctx.translate(540,405);ctx.rotate(-.025);
   ctx.shadowColor='#000000aa';ctx.shadowBlur=34;ctx.shadowOffsetY=18;
   ctx.fillStyle='#d1cbbd';ctx.fillRect(-438,-282,876,560);
   ctx.shadowBlur=24;ctx.fillStyle='#f5f1e6';ctx.fillRect(-455,-300,876,560);
   ctx.shadowColor='transparent';
-  ctx.fillStyle='#6c6a63';ctx.font='700 14px Raleway';ctx.fillText('A USEFUL IDEA TO TAKE WITH YOU',-400,-220);
+  ctx.fillStyle='#6c6a63';ctx.font='700 14px Raleway';ctx.fillText('A useful idea to take with you',-400,-220);
   let lines=[];ctx.font='900 68px Raleway';const words=post.title.split(' ');let line='';
   for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>785&&line){lines.push(line);line=word}else line=test}
   if(line)lines.push(line);
@@ -42,15 +42,15 @@ function draw(post){
   lines.slice(0,4).forEach(t=>{ctx.fillText(t,-400,hy);hy+=78});
   const shortCopy={approach:'Start with the real problem. Build what helps.',products:'Useful digital tools, shaped around everyday needs.',technology:'Big ideas in technology, made easier to understand.',ideas:'Small everyday frustrations can inspire useful tools.'}[post.cat]||'Ideas into useful technology.';
   wrap(shortCopy,-396,hy+8,760,34,'500 24px Raleway','#55534d');
-  const highlights=post.cat==='products'?['REAL-WORLD TOOLS','MADE TO BE USEFUL']:post.cat==='technology'?['TECH, MADE CLEAR','LESS JARGON']:post.cat==='ideas'?['EVERYDAY PROBLEMS','PRACTICAL THINKING']:['UNDERSTAND','BUILD','IMPROVE'];
+  const highlights=post.cat==='products'?['Real-world tools','Made to be useful']:post.cat==='technology'?['Tech, made clear','Less jargon']:post.cat==='ideas'?['Everyday problems','Practical thinking']:['Understand','Build','Improve'];
   highlights.slice(0,3).forEach((t,i)=>{const x=-398+i*255;ctx.fillStyle='#ffca02';roundRect(ctx,x,178,235,55,8);ctx.fill();ctx.fillStyle='#111111';ctx.font='800 14px Raleway';ctx.fillText(t,x+14,212)});
   ctx.restore();
   // Black footer with one clear, high-contrast destination card.
   ctx.fillStyle='#080808';ctx.fillRect(0,790,W,290);
   ctx.fillStyle='#ffca02';ctx.fillRect(58,830,9,155);
-  const punch=post.cat==='technology'?'MAKE TECH MAKE SENSE':post.cat==='products'?'TOOLS THAT DO SOMETHING USEFUL':post.cat==='ideas'?'TURN EVERYDAY PROBLEMS INTO IDEAS':'SOLVE WHAT MATTERS';
+  const punch=post.cat==='technology'?'Make tech make sense':post.cat==='products'?'Tools that do something useful':post.cat==='ideas'?'Turn everyday problems into ideas':'Solve what matters';
   ctx.fillStyle='#f5f1e6';ctx.font='900 39px Raleway';ctx.fillText(punch,91,875);
-  ctx.fillStyle='#aaa69b';ctx.font='500 19px Raleway';ctx.fillText('BUILD. EXPERIMENT. IMPROVE.',93,925);
+  ctx.fillStyle='#aaa69b';ctx.font='500 19px Raleway';ctx.fillText('Build. Experiment. Improve.',93,925);
   ctx.fillStyle='#ffca02';roundRect(ctx,91,958,390,74,10);ctx.fill();
   ctx.fillStyle='#111111';ctx.font='900 31px Raleway';ctx.fillText('likwid.vercel.app',112,1005);
 }
