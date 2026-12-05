@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909"><title>Flyer Studio — Likwid Labs</title>
 <style>
 :root{--bg:#090909;--yellow:#ffca02;--paper:#f5f3ec;--muted:#aaa69b}*{box-sizing:border-box}body{margin:0;background:#111;color:var(--paper);font-family:Inter,system-ui,sans-serif}.wrap{width:min(1080px,calc(100% - 32px));margin:auto}.top{padding:24px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff20}.brand{font-weight:900;letter-spacing:.14em}.top a{color:var(--yellow);text-decoration:none;font-size:13px}.layout{display:grid;grid-template-columns:330px 1fr;gap:28px;padding:34px 0 60px}.panel{background:#1a1a1b;border:1px solid #ffffff20;border-radius:18px;padding:22px;height:max-content}.eyebrow{color:var(--yellow);font-size:10px;letter-spacing:.16em;font-weight:900}.panel h1{font-size:29px;line-height:1.05;letter-spacing:-.06em;margin:12px 0}.panel p{color:var(--muted);font-size:13px;line-height:1.7}.label{display:block;font-size:11px;font-weight:800;margin:20px 0 8px}select,button{font:inherit}select{width:100%;background:#0c0c0c;color:white;border:1px solid #ffffff30;padding:12px;border-radius:10px}.btn{display:block;width:100%;padding:14px;border:0;border-radius:99px;font-weight:900;cursor:pointer;margin-top:12px}.primary{background:var(--yellow);color:#111}.secondary{background:transparent;border:1px solid #ffffff40;color:white}.hint{font-size:10px!important}.preview{min-width:0}.previewHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;color:#aaa;font-size:11px}.stage{background:#242424;padding:20px;border-radius:18px;display:grid;place-items:center}.stage canvas{width:min(100%,720px);height:auto;box-shadow:0 18px 60px #0009}.postTitle{font-weight:900;font-size:14px;margin-top:18px}.postBody{color:#aaa;font-size:12px;line-height:1.7;max-width:720px}.notice{color:#8f8b80;font-size:10px;line-height:1.6;margin-top:20px}@media(max-width:760px){.layout{grid-template-columns:1fr}.stage{padding:8px}.top{gap:10px}.top a{font-size:11px}}
-</style></head><body><header class="wrap top"><a href="/" class="brand">LIKWID LABS</a><a href="/">← Back to website</a></header><main class="wrap layout"><section class="panel"><div class="eyebrow">LIKWID LABS / CONTENT STUDIO</div><h1>Useful ideas.<br>Ready to share.</h1><p></p><label class="label" for="category">Choose a content theme</label><select id="category"><option value="all">Surprise me — all topics</option><option value="approach">How we solve problems</option><option value="products">Our products</option><option value="technology">Technology explained</option><option value="ideas">Everyday problems & ideas</option></select><button class="btn primary" id="random">Generate another post ↻</button><button class="btn secondary" id="download">Download square PNG ↓</button><p class="hint">Designed at 1080 × 1080 pixels for Instagram, Facebook and other square social placements.</p><p class="notice"></p></section><section class="preview"><div class="previewHead"><span>LIVE PREVIEW</span><span>1080 × 1080 / PNG</span></div><div class="stage"><canvas id="art" width="1080" height="1080" aria-label="Generated Likwid Labs social media flyer"></canvas></div><div class="postTitle" id="title"></div><div class="postBody" id="body"></div></section></main>
+</style></head><body><header class="wrap top"><a href="/" class="brand">LIKWID LABS</a><a href="/">← Back to website</a></header><main class="wrap layout"><section class="panel"><div class="eyebrow">LIKWID LABS / CONTENT STUDIO</div><h1>Useful ideas.<br>Ready to share.</h1><p></p><label class="label" for="format">Flyer format</label><select id="format"><option value="square">Square · 1080 × 1080</option><option value="portrait">Portrait · 1080 × 1350</option></select><label class="label" for="category">Choose a content theme</label><select id="category"><option value="all">Surprise me — all topics</option><option value="approach">How we solve problems</option><option value="products">Our products</option><option value="technology">Technology explained</option><option value="ideas">Everyday problems & ideas</option></select><button class="btn primary" id="random">Generate another post ↻</button><button class="btn secondary" id="download">Download PNG ↓</button><p class="hint">Choose square or portrait format for your social media placement.</p><p class="notice"></p></section><section class="preview"><div class="previewHead"><span>LIVE PREVIEW</span><span id="dimensions">1080 × 1080 / PNG</span></div><div class="stage"><canvas id="art" width="1080" height="1080" aria-label="Generated Likwid Labs social media flyer"></canvas></div><div class="postTitle" id="title"></div><div class="postBody" id="body"></div></section></main>
 <script>
 const posts=[
 {cat:'approach',label:'A NOTE FROM THE LAB',title:'A useful app starts with a problem.',body:'Not with a screen. First, understand the friction. Then map the real workflow, build the smallest useful solution, and improve it with feedback.',steps:['Notice the problem','Understand the people','Build a useful solution','Test. Learn. Improve.'],cta:'Have a problem worth solving? Let’s build a practical solution together.'},
@@ -17,45 +17,67 @@ const posts=[
 const canvas=document.getElementById('art'),ctx=canvas.getContext('2d');let current;
 function wrap(text,x,y,max,lineHeight,font,color){ctx.font=font;ctx.fillStyle=color;const words=text.split(' ');let line='';for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>max&&line){ctx.fillText(line,x,y);line=word;y+=lineHeight}else line=test}if(line)ctx.fillText(line,x,y);return y}
 function draw(post){
-  ctx.clearRect(0,0,1080,1080);
-  const bg=ctx.createLinearGradient(0,0,1080,1080);bg.addColorStop(0,'#101014');bg.addColorStop(.55,'#19151f');bg.addColorStop(1,'#080808');
-  ctx.fillStyle=bg;ctx.fillRect(0,0,1080,1080);
-  const glow=ctx.createRadialGradient(790,570,30,790,570,560);glow.addColorStop(0,'#ffca0230');glow.addColorStop(1,'#ffca0000');ctx.fillStyle=glow;ctx.fillRect(0,0,1080,1080);
-  ctx.fillStyle='#ffca02';ctx.fillRect(0,0,1080,12);ctx.fillRect(0,1068,1080,12);
-  ctx.fillStyle='#ffca02';ctx.fillRect(66,58,58,58);ctx.fillStyle='#090909';ctx.font='900 42px Arial';ctx.fillText('L',82,101);
-  ctx.fillStyle='#f5f3ec';ctx.font='900 29px Arial';ctx.fillText('LIKWID LABS',145,99);
-  ctx.fillStyle='#aaa69b';ctx.font='700 14px Arial';ctx.fillText('IDEAS INTO USEFUL TECHNOLOGY',147,125);
-  ctx.fillStyle='#ffca02';ctx.font='900 17px Arial';ctx.fillText(post.label.toUpperCase(),68,218);
-  let headline=post.title;
-  let y=wrap(headline,68,315,490,76,'900 62px Arial','#f5f3ec');
-  const shortCopy={
-    approach:'Start with the real problem. Build what helps.',
-    products:'Useful digital tools, shaped around everyday needs.',
-    technology:'Big ideas in technology, made easier to understand.',
-    ideas:'Small everyday frustrations can inspire useful tools.'
-  }[post.cat]||'Ideas into useful technology.';
-  wrap(shortCopy,72,y+42,455,34,'400 23px Arial','#d4d0c7');
-  // A luminous, dimensional graphic carries the message instead of a crowded list.
-  const cx=800,cy=710;
-  ctx.save();
-  ctx.shadowColor='#ffca02';ctx.shadowBlur=55;
-  const orb=ctx.createRadialGradient(cx-90,cy-120,20,cx,cy,330);orb.addColorStop(0,'#fff3b0');orb.addColorStop(.18,'#ffca02');orb.addColorStop(.58,'#8b6500');orb.addColorStop(1,'#211b0b');
-  ctx.fillStyle=orb;ctx.beginPath();ctx.arc(cx,cy,250,0,Math.PI*2);ctx.fill();ctx.restore();
-  ctx.save();ctx.translate(cx,cy);ctx.rotate(-.35);
-  ctx.strokeStyle='#fff4c2';ctx.lineWidth=5;ctx.globalAlpha=.8;
-  for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(0,0,300-i*42,118+i*34,i*.18,0,Math.PI*2);ctx.stroke()}
-  ctx.strokeStyle='#ffdf55';ctx.lineWidth=2;ctx.globalAlpha=.65;
-  for(let i=-2;i<=2;i++){ctx.beginPath();ctx.moveTo(i*58,-210);ctx.lineTo(i*58,210);ctx.stroke()}
-  ctx.restore();
-  // Floating glass panel gives the artwork depth, echoing the supplied reference.
-  ctx.fillStyle='#0a090dcc';ctx.strokeStyle='#ffffff75';ctx.lineWidth=2;
-  roundRect(ctx,520,450,490,390,32);ctx.fill();ctx.stroke();
-  ctx.fillStyle='#ffca02';ctx.font='900 15px Arial';ctx.fillText('BUILD  /  EXPERIMENT  /  IMPROVE',555,505);
-  ctx.fillStyle='#f5f3ec';ctx.font='900 48px Arial';ctx.fillText(post.cat==='technology'?'MAKE IT CLEAR':post.cat==='products'?'MADE TO BE USEFUL':post.cat==='ideas'?'THINK PRACTICAL':'SOLVE WHAT MATTERS',555,580);
-  ctx.fillStyle='#aaa69b';ctx.font='600 19px Arial';ctx.fillText('LIKWID LABS',68,1008);
-  ctx.fillStyle='#aaa69b';ctx.font='600 16px Arial';ctx.fillText('likwid.vercel.app',850,1008);
+  const portrait=document.getElementById('format').value==='portrait';
+  const W=1080,H=portrait?1350:1080;
+  canvas.width=W;canvas.height=H;
+  ctx.clearRect(0,0,W,H);
+  if(!portrait){
+    const bg=ctx.createLinearGradient(0,0,1080,1080);bg.addColorStop(0,'#101014');bg.addColorStop(.55,'#19151f');bg.addColorStop(1,'#080808');
+    ctx.fillStyle=bg;ctx.fillRect(0,0,1080,1080);
+    const glow=ctx.createRadialGradient(790,570,30,790,570,560);glow.addColorStop(0,'#ffca0230');glow.addColorStop(1,'#ffca0000');ctx.fillStyle=glow;ctx.fillRect(0,0,1080,1080);
+    ctx.fillStyle='#ffca02';ctx.fillRect(0,0,1080,12);ctx.fillRect(0,1068,1080,12);
+    ctx.fillStyle='#ffca02';ctx.fillRect(66,58,58,58);ctx.fillStyle='#090909';ctx.font='900 42px Arial';ctx.fillText('L',82,101);
+    ctx.fillStyle='#f5f3ec';ctx.font='900 29px Arial';ctx.fillText('LIKWID LABS',145,99);
+    ctx.fillStyle='#aaa69b';ctx.font='700 14px Arial';ctx.fillText('IDEAS INTO USEFUL TECHNOLOGY',147,125);
+    ctx.fillStyle='#ffca02';ctx.font='900 17px Arial';ctx.fillText(post.label.toUpperCase(),68,218);
+    let y=wrap(post.title,68,315,490,76,'900 62px Arial','#f5f3ec');
+    const shortCopy={approach:'Start with the real problem. Build what helps.',products:'Useful digital tools, shaped around everyday needs.',technology:'Big ideas in technology, made easier to understand.',ideas:'Small everyday frustrations can inspire useful tools.'}[post.cat]||'Ideas into useful technology.';
+    wrap(shortCopy,72,y+42,455,34,'400 23px Arial','#d4d0c7');
+    const cx=800,cy=710;ctx.save();ctx.shadowColor='#ffca02';ctx.shadowBlur=55;
+    const orb=ctx.createRadialGradient(cx-90,cy-120,20,cx,cy,330);orb.addColorStop(0,'#fff3b0');orb.addColorStop(.18,'#ffca02');orb.addColorStop(.58,'#8b6500');orb.addColorStop(1,'#211b0b');
+    ctx.fillStyle=orb;ctx.beginPath();ctx.arc(cx,cy,250,0,Math.PI*2);ctx.fill();ctx.restore();
+    ctx.save();ctx.translate(cx,cy);ctx.rotate(-.35);ctx.strokeStyle='#fff4c2';ctx.lineWidth=5;ctx.globalAlpha=.8;
+    for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(0,0,300-i*42,118+i*34,i*.18,0,Math.PI*2);ctx.stroke()}
+    ctx.strokeStyle='#ffdf55';ctx.lineWidth=2;ctx.globalAlpha=.65;for(let i=-2;i<=2;i++){ctx.beginPath();ctx.moveTo(i*58,-210);ctx.lineTo(i*58,210);ctx.stroke()}ctx.restore();
+    ctx.fillStyle='#0a090dcc';ctx.strokeStyle='#ffffff75';ctx.lineWidth=2;roundRect(ctx,520,450,490,390,32);ctx.fill();ctx.stroke();
+    ctx.fillStyle='#ffca02';ctx.font='900 15px Arial';ctx.fillText('BUILD  /  EXPERIMENT  /  IMPROVE',555,505);
+    ctx.fillStyle='#f5f3ec';ctx.font='900 48px Arial';ctx.fillText(post.cat==='technology'?'MAKE IT CLEAR':post.cat==='products'?'MADE TO BE USEFUL':post.cat==='ideas'?'THINK PRACTICAL':'SOLVE WHAT MATTERS',555,580);
+    ctx.fillStyle='#aaa69b';ctx.font='600 19px Arial';ctx.fillText('LIKWID LABS',68,1008);ctx.font='600 16px Arial';ctx.fillText('likwid.vercel.app',850,1008);
+  } else {
+    // Portrait poster: layered paper, oversized typography and a pinned note.
+    const bg=ctx.createLinearGradient(0,0,1080,1350);bg.addColorStop(0,'#17151d');bg.addColorStop(.55,'#29202e');bg.addColorStop(1,'#090909');
+    ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+    ctx.strokeStyle='#ffffff12';ctx.lineWidth=1;
+    for(let x=0;x<=W;x+=54){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}
+    for(let y=0;y<=H;y+=54){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+    ctx.fillStyle='#ffca02';ctx.fillRect(0,0,W,14);ctx.fillRect(0,H-14,W,14);
+    ctx.fillStyle='#ffca02';ctx.fillRect(66,48,58,58);ctx.fillStyle='#090909';ctx.font='900 42px Arial';ctx.fillText('L',82,91);
+    ctx.fillStyle='#f5f3ec';ctx.font='900 29px Arial';ctx.fillText('LIKWID LABS',145,89);
+    ctx.fillStyle='#aaa69b';ctx.font='700 14px Arial';ctx.fillText('IDEAS INTO USEFUL TECHNOLOGY',147,115);
+    // Paper sheets behind the main card.
+    ctx.save();ctx.translate(540,375);ctx.rotate(-.045);ctx.fillStyle='#c9c5bc';ctx.shadowColor='#0009';ctx.shadowBlur=24;ctx.fillRect(-430,-260,860,530);ctx.restore();
+    ctx.save();ctx.translate(540,365);ctx.rotate(-.045);ctx.shadowColor='#000b';ctx.shadowBlur=32;ctx.fillStyle='#f5f3ec';ctx.fillRect(-445,-275,890,550);
+    ctx.fillStyle='#77736c';ctx.font='700 16px Arial';ctx.fillText(post.label.toUpperCase(),-390,-190);
+    let headlineLines=[];ctx.font='900 66px Arial';let words=post.title.split(' '),line='';
+    for(const word of words){const test=line?line+' '+word:word;if(ctx.measureText(test).width>790&&line){headlineLines.push(line);line=word}else line=test}if(line)headlineLines.push(line);
+    ctx.fillStyle='#17151d';let hy=-92;headlineLines.slice(0,4).forEach(t=>{ctx.fillText(t,-390,hy);hy+=78});
+    const copy={approach:'Start with the real problem. Build what helps.',products:'Useful digital tools, shaped around everyday needs.',technology:'Big ideas in technology, made easier to understand.',ideas:'Small everyday frustrations can inspire useful tools.'}[post.cat]||'Ideas into useful technology.';
+    ctx.fillStyle='#37333a';ctx.font='400 25px Arial';wrap(copy,-385,hy+15,760,34,'400 25px Arial','#37333a');
+    // Binder clip accent.
+    ctx.fillStyle='#151515';roundRect(ctx,-395,-305,105,62,10);ctx.fill();ctx.strokeStyle='#b9b9b9';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(-370,-300);ctx.bezierCurveTo(-430,-385,-315,-390,-330,-300);ctx.stroke();
+    ctx.restore();
+    // Bright pinned note, with one concise category statement.
+    ctx.save();ctx.translate(780,895);ctx.rotate(.09);ctx.fillStyle='#ffca02';ctx.shadowColor='#0008';ctx.shadowBlur=22;ctx.fillRect(-180,-120,360,240);
+    ctx.fillStyle='#17151d';ctx.font='900 17px Arial';ctx.fillText('LIKWID LABS / FIELD NOTE',-145,-65);
+    ctx.font='900 38px Arial';const punch=post.cat==='technology'?'TECH, MADE CLEAR':post.cat==='products'?'MADE TO BE USEFUL':post.cat==='ideas'?'THINK PRACTICAL':'SOLVE WHAT MATTERS';wrap(punch,-145,5,290,45,'900 38px Arial','#17151d');
+    ctx.fillStyle='#17151d';ctx.beginPath();ctx.arc(0,-120,13,0,Math.PI*2);ctx.fill();ctx.restore();
+    ctx.fillStyle='#f5f3ec';ctx.font='900 24px Arial';ctx.fillText('BUILD. EXPERIMENT. IMPROVE.',68,1260);
+    ctx.fillStyle='#aaa69b';ctx.font='600 19px Arial';ctx.fillText('likwid.vercel.app',790,1260);
+  }
 }
 function roundRect(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
-function pick(){const c=document.getElementById('category').value;const pool=posts.filter(p=>c==='all'||p.cat===c);current=pool[Math.floor(Math.random()*pool.length)];draw(current);document.getElementById('title').textContent=current.title;document.getElementById('body').textContent=current.body}
-document.getElementById('random').addEventListener('click',pick);document.getElementById('category').addEventListener('change',pick);document.getElementById('download').addEventListener('click',()=>{const a=document.createElement('a');a.download='likwid-labs-social-post.png';a.href=canvas.toDataURL('image/png');a.click()});pick();
+function pick(){const c=document.getElementById('category').value;const pool=posts.filter(p=>c==='all'||p.cat===c);current=pool[Math.floor(Math.random()*pool.length)];draw(current);document.getElementById('title').textContent=current.title;document.getElementById('body').textContent=current.body;updateFormatLabels()}
+function updateFormatLabels(){const portrait=document.getElementById('format').value==='portrait';document.getElementById('dimensions').textContent=portrait?'1080 × 1350 / PNG':'1080 × 1080 / PNG';document.getElementById('download').textContent=portrait?'Download portrait PNG ↓':'Download square PNG ↓'}
+document.getElementById('format').addEventListener('change',()=>{if(current)draw(current);updateFormatLabels()})
+document.getElementById('random').addEventListener('click',pick);document.getElementById('category').addEventListener('change',pick);document.getElementById('download').addEventListener('click',()=>{const a=document.createElement('a');a.download=document.getElementById('format').value==='portrait'?'likwid-labs-portrait-post.png':'likwid-labs-square-post.png';a.href=canvas.toDataURL('image/png');a.click()});pick();
 </script></body></html>
